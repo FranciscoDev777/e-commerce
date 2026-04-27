@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TeraDeryck | High Performance</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="success-modal" class="modal-overlay">
+    <div class="modal-content">
+        <div class="success-icon">✓</div>
+        <h2>Compra confirmada</h2>
+        <p>Seu setup gamer está sendo preparado para o envio.</p>
+        <button onclick="fecharModal()" class="close-modal-btn">Excelente!</button>
+    </div>
+</div>
+
+    <header class="gamer-header">
+        <div class="logo">TERA<span>DERYCK</span></div>
+        <div class="search-bar">
+            <input type="text" id="search-input" placeholder="Buscar GPU, Processador, Teclado...">
+        </div>
+        <div class="cart-btn" onclick="toggleCart()">
+            <span class="icon">🛒</span>
+            <span id="cart-count">0</span>
+        </div>
+    </header>
+
+    <aside class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-top">
+            <h2>Setup Atual</h2>
+            <button onclick="toggleCart()">X</button>
+        </div>
+        <div id="cart-items-list" class="cart-items"></div>
+        <div class="cart-footer">
+            <div class="total-box">Total: <span id="cart-total">R$ 0,00</span></div>
+            <button class="buy-finish">Finalizar Compra</button>
+        </div>
+    </aside>
+
+    <main class="container">
+        <nav class="filters">
+            <button class="filter-tag active" onclick="filtrar('Todos')">Todos</button>
+            <button class="filter-tag" onclick="filtrar('Hardware')">Hardware</button>
+            <button class="filter-tag" onclick="filtrar('Periféricos')">Periféricos</button>
+            <button class="filter-tag" onclick="filtrar('Monitores')">Monitores</button>
+        </nav>
+
+        <div class="pc-grid" id="product-list"></div>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>     

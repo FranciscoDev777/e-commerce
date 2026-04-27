@@ -1,0 +1,149 @@
+[
+  {
+    "id": 1777297767681,
+    "items": [
+      {
+        "id": 1,
+        "nome": "RTX 4070 Super",
+        "preco": 4599,
+        "cat": "Hardware",
+        "img": "https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&fit=crop&q=80&w=400"
+      },
+      {
+        "id": 3,
+        "nome": "Ryzen 7 7800X3D",
+        "preco": 2800,
+        "cat": "Hardware",
+        "img": "https://images.unsplash.com/photo-1591405351990-4726e331f141?auto=format&fit=crop&q=80&w=400"
+      }
+    ],
+    "total": 7399,
+    "data": "2026-04-27T13:49:27.682Z"
+  },
+  {
+    "id": 1777297976965,
+    "items": [
+      {
+        "id": 2,
+        "nome": "Teclado Mecânico RGB",
+        "preco": 350,
+        "cat": "Periféricos",
+        "img": "https://images.unsplash.com/photo-1511467687858-23d96c32e4ae?auto=format&fit=crop&q=80&w=400"
+      }
+    ],
+    "total": 350,
+    "data": "2026-04-27T13:52:56.965Z"
+  },
+  {
+    "id": 1777297986268,
+    "items": [
+      {
+        "id": 2,
+        "nome": "Teclado Mecânico RGB",
+        "preco": 350,
+        "cat": "Periféricos",
+        "img": "https://images.unsplash.com/photo-1511467687858-23d96c32e4ae?auto=format&fit=crop&q=80&w=400"
+      }
+    ],
+    "total": 350,
+    "data": "2026-04-27T13:53:06.268Z"
+  },
+  {
+    "id": 1777298849566,
+    "items": [
+      {
+        "id": 1,
+        "nome": "RTX 4070 Super",
+        "preco": 4599,
+        "cat": "Hardware",
+        "img": "https://images.unsplash.com/photo-1591488320449-011701bb6704?w=400",
+        "estoque": 8
+      },
+      {
+        "id": 3,
+        "nome": "Ryzen 7 7800X3D",
+        "preco": 2800,
+        "cat": "Hardware",
+        "img": "https://images.unsplash.com/photo-1591405351990-4726e331f141?w=400",
+        "estoque": 6
+      },
+      {
+        "id": 4,
+        "nome": "Monitor 144Hz IPS",
+        "preco": 1200,
+        "cat": "Monitores",
+        "img": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=400",
+        "estoque": 12
+      },
+      {
+        "id": 4,
+        "nome": "Monitor 144Hz IPS",
+        "preco": 1200,
+        "cat": "Monitores",
+        "img": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=400",
+        "estoque": 12
+      }
+    ],
+    "total": 9799,
+    "data": "2026-04-27T14:07:29.566Z"
+  },
+  {
+    "id": 1777299054121,
+    "itens": [
+      {
+        "id": 1,
+        "nome": "RTX 4070 Super",
+        "preco": 4599
+      },
+      {
+        "id": 2,
+        "nome": "Teclado Mecânico RGB",
+        "preco": 350
+      },
+      {
+        "id": 3,
+        "nome": "Ryzen 7 7800X3D",
+        "preco": 2800
+      },
+      {
+        "id": 4,
+        "nome": "Monitor 144Hz IPS",
+        "preco": 1200
+      },
+      {
+        "id": 6,
+        "nome": "Gabinete Aquário",
+        "preco": 550
+      },
+      {
+        "id": 5,
+        "nome": "Mouse Gamer Pro 26K",
+        "preco": 420
+      }
+    ],
+    "total": 9919,
+    "data": "2026-04-27T14:10:54.121Z"
+  },
+  {
+    "id": 1777299154446,
+    "itens": [
+      {
+        "id": 5,
+        "nome": "Mouse Gamer Pro 26K",
+        "preco": 420
+      },
+      {
+        "id": 2,
+        "nome": "Teclado Mecânico RGB",
+        "preco": 350
+      },
+      {
+        "id": 4,
+        "nome": "Monitor 144Hz IPS",
+        "preco": 1200
+      }
+    ],
+    "total": 1970,
+    "data": "2026-04-27T14:12:34.446Z"
+  }
+]

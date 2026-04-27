@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "nome": "RTX 4070 Super",
+    "preco": 4599,
+    "cat": "Hardware",
+    "img": "https://images.unsplash.com/photo-1591488320449-011701bb6704?w=400",
+    "estoque": 6
+  },
+  {
+    "id": 2,
+    "nome": "Teclado Mecânico RGB",
+    "preco": 350,
+    "cat": "Periféricos",
+    "img": "https://images.unsplash.com/photo-1511467687858-23d96c32e4ae?w=400",
+    "estoque": 13
+  },
+  {
+    "id": 3,
+    "nome": "Ryzen 7 7800X3D",
+    "preco": 2800,
+    "cat": "Hardware",
+    "img": "https://images.unsplash.com/photo-1591405351990-4726e331f141?w=400",
+    "estoque": 4
+  },
+  {
+    "id": 4,
+    "nome": "Monitor 144Hz IPS",
+    "preco": 1200,
+    "cat": "Monitores",
+    "img": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=400",
+    "estoque": 8
+  },
+  {
+    "id": 5,
+    "nome": "Mouse Gamer Pro 26K",
+    "preco": 420,
+    "cat": "Periféricos",
+    "img": "https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?w=400",
+    "estoque": 18
+  },
+  {
+    "id": 6,
+    "nome": "Gabinete Aquário",
+    "preco": 550,
+    "cat": "Hardware",
+    "img": "https://images.unsplash.com/photo-1587202372775-e229f172b9d7?w=400",
+    "estoque": 8
+  }
+]
